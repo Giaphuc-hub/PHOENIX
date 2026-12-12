@@ -38,9 +38,7 @@
                                 <li><strong>Trụ sở đầu tiên:</strong> 215 – 215A Hồ Tùng Mậu, phường Hòa Minh, quận Liên Chiểu, Đà Nẵng.</li>
                                 <li><strong>Mô hình hoạt động:</strong> Định vị là <em>Trung tâm Anh ngữ & Gia sư Phoenix</em> với phương châm: <strong>"Dạy thật – Học thật – Để tạo ra giá trị thật"</strong>. Dạy kèm nhóm nhỏ (5–10 học viên), kết hợp tiếng Anh, bồi dưỡng kiến thức phổ thông và rèn luyện kỹ năng sống, uốn nắn nhân cách.</li>
                             </ul>
-                            <div class="event-imgphoenix">
-                                <img src="images.jpg" alt="Giai đoạn thành lập và nền tảng ban đầu">
-                            </div>
+
                         </article>
                     </div>
                     <div class="watermark-col">
@@ -53,7 +51,11 @@
             <section class="slide right-side" data-year="2021 - 2024">
                 <div class="slide-inner">
                     <div class="watermark-col">
-                        <span class="big-year">2021<br> - <br>2024</span>
+                        <div class="big-year">
+                            <span>2021</span>
+                            <span class="dash">-</span>
+                            <span>2024</span>
+                        </div>
                     </div>
                     <div class="card-col">
                         <article class="event-card nay">
@@ -87,7 +89,11 @@
                         </article>
                     </div>
                     <div class="watermark-col">
-                        <span class="big-year">2025<br> - <br>2026</span>
+                        <div class="big-year">
+                            <span>2021</span>
+                            <span class="dash">-</span>
+                            <span>2024</span>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -122,7 +128,7 @@
         <!-- Thanh điều hướng Dòng thời gian cố định bên phải -->
         <aside class="timeline-sidebar">
             <div class="sidebar-card">
-                <div class="sidebar-title">DÒNG<br>THỜI<br>GIAN</div>
+                <div class="sidebar-title">DÒNG  THỜI  GIAN</div>
                 <ul class="year-list" id="yearNav">
                     <li class="active" data-index="0">2020</li>
                     <li data-index="1">2021 - 2024</li>
@@ -179,24 +185,6 @@
             }
         }, { passive: false });
 
-        // Vuốt cảm ứng trên điện thoại / trackpad
-        let touchStartY = 0;
-        window.addEventListener('touchstart', (e) => {
-            touchStartY = e.touches[0].clientY;
-        }, { passive: true });
-
-        window.addEventListener('touchend', (e) => {
-            if (isAnimating) return;
-            const touchEndY = e.changedTouches[0].clientY;
-            const diff = touchStartY - touchEndY;
-
-            if (diff > 40) {
-                goToSlide(currentIndex + 1);
-            } else if (diff < -40) {
-                goToSlide(currentIndex - 1);
-            }
-        }, { passive: true });
-
         // Phím mũi tên Lên / Xuống
         window.addEventListener('keydown', (e) => {
             if (e.key === 'ArrowDown' || e.key === 'PageDown') {
@@ -205,6 +193,13 @@
             } else if (e.key === 'ArrowUp' || e.key === 'PageUp') {
                 e.preventDefault();
                 goToSlide(currentIndex - 1);
+            }
+        });
+         // Phím space
+        window.addEventListener('keydown', (e) => {
+            if (e.code === 'Space' || e.key === 'PageDown') {
+                e.preventDefault();
+                goToSlide(currentIndex + 1);
             }
         });
 

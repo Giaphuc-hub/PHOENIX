@@ -1,0 +1,226 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(115deg, #fff9e9, #ffefc3); /* Nền kem vàng dịu */
+    margin: 0;
+    padding: 20px;
+}
+.container {
+    width: 850px;
+    margin: auto;
+}
+.tieude {
+    text-align: center;
+    padding: 5px 0 15px;
+}
+.tieude h1 {
+    color: black;
+    font-size: 42px;
+    margin: 0;
+}
+.tieude p {
+    color: #444444;
+    font-size: 18px;
+    margin: 12px 0;
+}
+.timkiem {
+    width: 680px;
+    height: 58px;
+    margin: 15px auto 30px;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #fffd85;
+    border-radius: 35px;
+    background: linear-gradient(115deg, #fff9e9, #ffefc3); /* Nền kem vàng dịu */
+    box-shadow: 0 0 0 4px #fffeaa;
+}
+.timkiem:focus-within {
+    box-shadow: 0 0 0 5px #fffd6c;
+    border: 2px solid #fffd85;
+}
+.timkiem input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    padding: 10px;
+}
+.kinhlup {
+    font-size: 18px;
+    margin-right: 10px;
+}
+.cauhoi,
+.email {
+    width: 100%;
+    background: linear-gradient(115deg, #fff9e9, #ffefc3); /* Nền kem vàng dịu */
+    border: 1px solid #000000;
+    border-radius: 12px;
+    overflow: hidden;/* ẩn nd tràn ra ngoài khung*/
+    margin-bottom: 25px;
+    box-shadow: 0 2px 4px #feffd5;
+}
+.cauhoi .thanh-tieude {
+    background-color: #252525;
+    color: #FFE34A;
+}
+.email .thanh-tieude {
+    background-color: #FFE34A;
+    color: #252525;
+}
+.cauhoi .icon {
+    color: #FFE34A;
+}
+.email .icon {
+    color: #252525;
+}
+.thanh-tieude {
+    height: 64px;
+    display: flex;
+    align-items: center;
+    padding: 0 25px;
+    gap: 12px;
+}
+.thanh-tieude h3 {
+    font-size: 17px;
+    margin: 0;
+}
+.icon {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+.danhsach details {
+    border-bottom: 1px solid #e8edf3;
+    background: linear-gradient(115deg, #fff9e9, #ffefc3); /* Nền kem vàng dịu */
+}
+.danhsach summary {
+    padding: 18px 24px;
+    cursor: pointer;
+    list-style: none;/*xóa dấu list ở đầu*/
+    font-size: 16px;
+    color: #000000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(115deg, #fff9e9, #ffefc3); /* Nền kem vàng dịu */
+}
+.danhsach details p {
+    padding: 0 24px 15px;
+    margin: 0;
+    color: #000000;
+    font-size: 15px;
+    line-height: 1.5;
+    text-align: left;
+}
+.email form {
+    padding: 24px;
+}
+.email label {
+    display: block;
+    color: #000000;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+.email input,
+.email textarea {
+    width: 100%;
+    border: 1px solid #000000;
+    border-radius: 8px;
+    padding: 12px 15px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    margin-bottom: 18px;
+    outline: none;
+}
+.email input {
+    height: 43px;
+}
+.email textarea {
+    height: 83px;
+    resize: none;/*ko cho kéo giãn text arena*/
+}
+.email input:focus,
+.email textarea:focus {
+    background: linear-gradient(115deg, #fff9e9, #ffefc3); /* Nền kem vàng dịu */
+}
+.nut-gui {
+    display: flex;
+    justify-content: flex-end;/* dồn về cuối */
+}
+.nut-gui button {
+    background: linear-gradient(115deg, #fff9e9, #ffefc3); /* Nền kem vàng dịu */
+    border: none;
+    border-radius: 8px;
+    padding: 12px 25px;
+    color: #D6A83D;
+    font-weight: bold;/*in đậm*/
+    cursor: pointer;
+}
+.nut-gui button:hover {
+    transition: 0.1s ;
+    background-color: #D6A83D;
+    color: #D6A83D;
+    transform: translateY(-2px)
+}
+.lienhe {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 10px 15px;
+}
+.thongtin {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    min-height: 75px;
+    border-radius: 15px;
+    border: 1px solid #fffef0;
+    background: linear-gradient(115deg, #fff9e9, #ffefc3); /* Nền kem vàng dịu */
+    box-shadow: 0 3px 6px rgba(120, 100, 0, 0.12);
+}
+.icon-lienhe {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    color: #000000;
+    background: linear-gradient(115deg, #fff9e9, #ffefc3); /* Nền kem vàng dịu */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 19px;
+}
+.thongtin h4 {
+    margin: 0 0 7px;
+    color: #000000;
+    font-size: 13px;
+}
+.thongtin p {
+    margin: 0;
+    color: #D6A83D;
+    font-size: 12px;
+    line-height: 1.5;
+}
+.cuoitrang {
+    text-align: center;
+    padding: 22px 0;
+    color: #000000;
+    font-size: 20px;
+    font-weight: bold;
+}
+.maulh {
+    background: #FFE34A;
+    border-radius: 8px;
+    border: 1px solid #fdffcf;
+    box-shadow: 0 2px 4px #feffd5;
+    padding: 5px 0;
+}
