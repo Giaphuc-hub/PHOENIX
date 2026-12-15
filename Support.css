@@ -165,7 +165,7 @@ body {
 .nut-gui button:hover {
     transition: 0.1s ;
     background-color: #D6A83D;
-    color: #D6A83D;
+    color: #000000;
     transform: translateY(-2px)
 }
 .lienhe {
