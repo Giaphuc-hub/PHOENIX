@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trung tâm Giáo Dục Phoenix</title>
+    <link rel="stylesheet" href="menu.css">
+</head>
+
+<body>
+
+    <!-- THANH ĐIỀU HƯỚNG -->
+    <header class="navbar">
+
+        <div class="logo">
+            <img src="Logo.jpg" alt="Logo Phoenix">
+            <span>PHOENIX</span>
+        </div>
+
+        <nav>
+            <a href="#" class="nav-link active" data-slide="0">Trang chủ</a>
+            <a href="About.html" class="nav-link" data-slide="1">Giới thiệu</a>
+            <a href="Course" class="nav-link" data-slide="2">Khóa học</a>
+            <a href="Thành viên.html" class="nav-link" data-slide="3">Nhân sự</a>
+            <a href="#" class="nav-link" data-slide="4">Liên hệ</a>
+        </nav>
+
+        <a href="SIGN.html" class="login-button">
+            Đăng nhập
+        </a>
+
+    </header>
+
+
+    <!-- KHU VỰC CHUYỂN TRANG -->
+    <main class="viewport">
+
+        <div class="slides-track">
+
+            <!-- TRANG 1: TRANG CHỦ -->
+            <section class="slide home-slide">
+
+                <div class="hero">
+
+                    <div class="hero-content">
+
+                        <span class="small-title">
+                            CHÀO MỪNG ĐẾN VỚI PHOENIX
+                        </span>
+
+                        <h1>
+                            Khơi nguồn tri thức,<br>
+                            <span>Kiến tạo tương lai</span>
+                        </h1>
+
+                        <p>
+                            Nơi khơi nguồn đam mê học tập, phát triển
+                            năng lực và đồng hành cùng thế hệ trẻ
+                            trên hành trình vươn tới thành công.
+                        </p>
+
+                        <button class="primary-button" type="button" onclick="showSlide(2)">
+                            Bắt đầu học ngay <span>→</span>
+                        </button>
+
+                        <div class="hero-statistics">
+
+                            <div class="watermark-stats" id="watermarkStatsBox">
+                                <div class="wm-stat-card">
+                                    <div class="wm-stat-number" data-target="100" data-suffix="%">0</div>
+                                    <div class="wm-stat-label">Tận tâm</div>
+                                </div>
+                                <div class="wm-stat-card">
+                                    <div class="wm-stat-number" data-target="9" data-suffix="+">0</div>
+                                    <div class="wm-stat-label">Môn học</div>
+                                </div>
+                                <div class="wm-stat-card">
+                                    <div class="wm-stat-number">Phoenix</div>
+                                    <div class="wm-stat-label">Đồng hành</div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="hero-image-box">
+                        <img id="heroImage"
+                             src="Đại diện anh.jpg"
+                             alt="Hình ảnh học tập">
+                        <div class="image-label">
+                            <span>✦</span>
+                            Học tập mỗi ngày
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="scroll-hint">
+                    <span>↓</span> Vuốt để khám phá
+                </div>
+
+            </section>
+
+
+            <!-- TRANG 2: GIỚI THIỆU -->
+            <section class="slide about-slide">
+
+                <div class="section-container">
+
+                    <div class="section-heading">
+
+                        <span class="small-title">
+                            VỀ CHÚNG TÔI
+                        </span>
+
+                        <h2>
+                            Chào mừng đến với
+                            <span>Phoenix</span>
+                        </h2>
+
+                        <p>
+                            Môi trường học tập tích cực, sáng tạo
+                            và phát triển toàn diện.
+                        </p>
+
+                    </div>
+
+
+                    <div class="about-content">
+
+                        <div class="about-image">
+                            <img src="SGK.png"
+                                 alt="Hoạt động học tập">
+                        </div>
+
+
+                        <div class="about-text">
+
+                            <h3>
+                                Học tập hôm nay,<br>
+                                thành công ngày mai!
+                            </h3>
+
+                            <p>
+                                Phoenix hướng đến việc xây dựng
+                                môi trường giáo dục thân thiện,
+                                giúp học sinh phát huy khả năng
+                                và khám phá niềm đam mê học tập.
+                            </p>
+
+                            <div class="about-features">
+
+                                <div class="feature">
+                                    <span>✦</span>
+                                    <div>
+                                        <h4>Chất lượng giáo dục</h4>
+                                        <p>Chú trọng kiến thức và kỹ năng.</p>
+                                    </div>
+                                </div>
+
+                                <div class="feature">
+                                    <span>✦</span>
+                                    <div>
+                                        <h4>Phương pháp sáng tạo</h4>
+                                        <p>Khuyến khích tư duy và khám phá.</p>
+                                    </div>
+                                </div>
+
+                                <div class="feature">
+                                    <span>✦</span>
+                                    <div>
+                                        <h4>Đồng hành phát triển</h4>
+                                        <p>Hỗ trợ học sinh trong học tập.</p>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <button class="primary-button"
+                                    onclick="showSlide(2)">
+                                Xem khóa học →
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- TRANG 3: KHÓA HỌC -->
+            <section class="slide course-slide">
+
+                <div class="section-container">
+
+                    <div class="section-heading">
+
+                        <span class="small-title">
+                            KHÁM PHÁ TRI THỨC
+                        </span>
+
+                        <h2>
+                            Các khóa học
+                            <span>nổi bật</span>
+                        </h2>
+
+                        <p>
+                            Lựa chọn môn học yêu thích và bắt đầu
+                            hành trình chinh phục tri thức.
+                        </p>
+
+                    </div>
+
+
+                    <div class="course-list">
+
+                        <!-- KHÓA HỌC TOÁN -->
+                        <div class="course-card">
+
+                            <div class="course-image math-image">
+                                <img src="Đại diện Toán 3.jpg" alt="Môn Toán">
+                            </div>
+
+                            <div class="course-info">
+
+                                <span class="course-tag">TƯ DUY</span>
+
+                                <h3>Toán học</h3>
+
+                                <p>
+                                    Rèn luyện tư duy logic,
+                                    khả năng phân tích và giải quyết vấn đề.
+                                </p>
+
+                                <a href="Toán.html">Khám phá khóa học →</a>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- KHÓA HỌC TIẾNG ANH -->
+                        <div class="course-card">
+
+                            <div class="course-image english-image">
+                                <img src="Đại diện anh.jpg" alt="Tiếng Anh">
+                            </div>
+
+                            <div class="course-info">
+
+                                <span class="course-tag">NGÔN NGỮ</span>
+
+                                <h3>Tiếng Anh</h3>
+
+                                <p>
+                                    Phát triển kỹ năng nghe, nói,
+                                    đọc, viết và giao tiếp.
+                                </p>
+
+                                <a href="Anh.html">Khám phá khóa học →</a>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- KHÓA HỌC KHTN -->
+                        <div class="course-card">
+
+                            <div class="course-image">
+                                <img src="Đại diện KHTN.jpg" alt="Khoa học tự nhiên">
+                            </div>
+
+                            <div class="course-info">
+
+                                <span class="course-tag">KHÁM PHÁ</span>
+
+                                <h3>Khoa học tự nhiên</h3>
+
+                                <p>
+                                    Khám phá thế giới tự nhiên
+                                    qua kiến thức và thực hành.
+                                </p>
+
+                                <a href="KHTN.html">Khám phá khóa học →</a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- TRANG 4: NHÂN SỰ -->
+            <section class="slide staff-slide">
+
+                <div class="section-container">
+
+                    <div class="section-heading">
+
+                        <span class="small-title">
+                            ĐỘI NGŨ GIÁO VIÊN
+                        </span>
+
+                        <h2>
+                            Những người đồng hành
+                            <span>cùng bạn</span>
+                        </h2>
+
+                        <p>
+                            Đội ngũ giáo viên tận tâm, giàu kinh nghiệm
+                            và luôn sẵn sàng chia sẻ kiến thức.
+                        </p>
+
+                    </div>
+
+
+                    <div class="staff-list">
+
+                        <!-- GIÁO VIÊN TOÁN -->
+                        <div class="staff-card">
+
+                            <div class="staff-image">
+                                <img src="Thay_Toan.png"
+                                     alt="Giáo viên Toán">
+                            </div>
+
+                            <div class="staff-info">
+
+                                <span class="course-tag">TOÁN HỌC</span>
+
+                                <h3>Thầy Nguyễn Minh Tuấn</h3>
+
+                                <p>Giảng viên Toán</p>
+
+                                <div class="experience">
+                                    ✦ Kinh nghiệm: 8 năm
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- GIÁO VIÊN TIẾNG ANH -->
+                        <div class="staff-card">
+
+                            <div class="staff-image">
+                                <img src="Co_Tieng_Anh.png"
+                                     alt="Giáo viên Tiếng Anh">
+                            </div>
+
+                            <div class="staff-info">
+
+                                <span class="course-tag">TIẾNG ANH</span>
+
+                                <h3>Cô Trần Thùy Linh</h3>
+
+                                <p>Giảng viên Tiếng Anh</p>
+
+                                <div class="experience">
+                                    ✦ Kinh nghiệm: 7 năm
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- GIÁO VIÊN KHTN -->
+                        <div class="staff-card">
+
+                            <div class="staff-image">
+                                <img src="Thay_KHTN.png"
+                                     alt="Giáo viên KHTN">
+                            </div>
+
+                            <div class="staff-info">
+
+                                <span class="course-tag">KHTN</span>
+
+                                <h3>Thầy Lê Hoàng Nam</h3>
+
+                                <p>Giảng viên KHTN</p>
+
+                                <div class="experience">
+                                    ✦ Kinh nghiệm: 6 năm
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- TRANG 5: LIÊN HỆ -->
+            <section class="slide contact-slide">
+
+                <div class="contact-content">
+
+                    <span class="small-title">
+                        KẾT NỐI VỚI PHOENIX
+                    </span>
+
+                    <h2>
+                        Bắt đầu hành trình<br>
+                        <span>học tập của bạn!</span>
+                    </h2>
+
+                    <p>
+                        Hãy cùng Phoenix khám phá tiềm năng,
+                        phát triển kiến thức và xây dựng tương lai.
+                    </p>
+
+                    <div class="contact-details">
+
+                        <div class="contact-item">
+                            <span>📩</span>
+                            <div>
+                                <h4>Email</h4>
+                                <p>phoenix.edu@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <span>📞</span>
+                            <div>
+                                <h4>Điện thoại</h4>
+                                <p>0774 455 584</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <span>🏠</span>
+                            <div>
+                                <h4>Địa chỉ</h4>
+                                <p>430 Kinh Dương Vương, phường Hòa Khánh, Đà Nẵng</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FOOTER -->
+                <footer class="footer">
+
+                    <div class="footer-logo">
+                        PHOENIX
+                    </div>
+
+                    <p>
+                        © 2026 Phoenix Education Center.
+                        All rights reserved.
+                    </p>
+
+                    <div class="footer-social">
+                        <span>Facebook</span>
+                        <span>Instagram</span>
+                        <span>Youtube</span>
+                    </div>
+
+                </footer>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        const viewport = document.querySelector(".viewport");
+        const track = document.querySelector(".slides-track");
+        const navLinks = document.querySelectorAll(".nav-link");
+        const totalSlides = 5;
+        let currentSlide = 0;
+        let isMoving = false;
+
+        function showSlide(index) {
+            if (index < 0 || index >= totalSlides || isMoving) return;
+
+            isMoving = true;
+            currentSlide = index;
+            track.style.transform = `translateY(-${currentSlide * 20}%)`;
+            navLinks.forEach(link => {
+                link.classList.toggle("active", Number(link.dataset.slide) === currentSlide);
+            });
+            setTimeout(() => { isMoving = false; }, 700);
+        }
+
+        navLinks.forEach(link => link.addEventListener("click", event => {
+            event.preventDefault();
+            showSlide(Number(link.dataset.slide));
+        }));
+
+        window.addEventListener("wheel", event => {
+            if (Math.abs(event.deltaY) < 10) return;
+            showSlide(currentSlide + (event.deltaY > 0 ? 1 : -1));
+        }, { passive: true });
+
+        window.addEventListener("keydown", event => {
+            if (["ArrowDown", "PageDown"].includes(event.key)) showSlide(currentSlide + 1);
+            if (["ArrowUp", "PageUp"].includes(event.key)) showSlide(currentSlide - 1);
+        });
+
+        let touchStartY = null;
+        viewport.addEventListener("touchstart", event => {
+            if (event.touches.length === 1) touchStartY = event.touches[0].clientY;
+        }, { passive: true });
+
+        viewport.addEventListener("touchend", event => {
+            if (touchStartY === null || event.changedTouches.length !== 1) return;
+            const distance = touchStartY - event.changedTouches[0].clientY;
+            if (Math.abs(distance) > 50) showSlide(currentSlide + (distance > 0 ? 1 : -1));
+            touchStartY = null;
+        }, { passive: true });
+
+        const heroImages = ["Đại diện anh.jpg", "Đại diện Toán 3.jpg", "SGK.png", "Đại diện anh 2.png", "Đại diện KHTN.jpg"];
+        const heroImage = document.getElementById("heroImage");
+        let imageIndex = 0;
+
+        heroImages.forEach(src => {
+            const img = new Image();
+            img.src = src;
+        });
+
+        setInterval(() => {
+            const nextIndex = (imageIndex + 1) % heroImages.length;
+            const newImage = new Image();
+            newImage.src = heroImages[nextIndex];
+            newImage.onload = () => {
+                heroImage.style.opacity = 0;
+                setTimeout(() => {
+                    heroImage.src = newImage.src;
+                    imageIndex = nextIndex;
+                    heroImage.style.opacity = 1;
+                }, 400);
+            };
+        }, 4000);
+
+        document.querySelectorAll(".wm-stat-number[data-target]").forEach(el => {
+            const target = Number(el.dataset.target);
+            const suffix = el.dataset.suffix || "";
+            let current = 0;
+            const step = Math.max(1, Math.ceil(target / 25));
+            const timer = setInterval(() => {
+                current = Math.min(target, current + step);
+                el.textContent = `${current}${suffix}`;
+                if (current >= target) clearInterval(timer);
+            }, 30);
+        });
+
+    </script>
+
+</body>
+</html>
